@@ -1,0 +1,26 @@
+1.package Assignment4;
+  import java.util.Scanner;
+  public class assignmt4 {
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+        System.out.print("Enter salary: ");
+        int salary = sc.nextInt();   
+
+        if (salary < 10000) {
+            System.out.println("Unskilled Labour");
+        } 
+        else if (salary >= 11000 && salary <= 15000) {
+            System.out.println("Skilled Labour");
+        } 
+        else if (salary > 15000) {
+            System.out.println("Manager");
+        } 
+        else {
+            System.out.println("Salary not in any category");
+        }
+}
+}
+
+2. for (int i = 2; i <= 20; i = i + 2) {
+    	   System.out.println("even number is :"+i);
+    	 }
